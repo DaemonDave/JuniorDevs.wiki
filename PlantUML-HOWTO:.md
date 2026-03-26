@@ -6,3 +6,5 @@ Real World Example PlantUMLs (.puml) [Examples](https://real-world-plantuml.com/
 
 [Plant UML Colors by NAME](https://crashedmind.github.io/PlantUMLHitchhikersGuide/color/color.html)
 
+[How To Make Sprites in PUML diagrams:](https://crashedmind.github.io/PlantUMLHitchhikersGuide/PlantUMLSpriteLibraries/plantuml_sprites.html)
+
