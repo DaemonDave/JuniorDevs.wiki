@@ -1,7 +1,19 @@
-
+[text](https://wilselby.com/research/arducopter/modeling/?_gl=1*nksdl9*_ga*NzM2MDQzMDgwLjE3NzQ2NTQxNzk.*_ga_47XLCXCV7B*czE3NzQ2NTQxNzkkbzEkZzAkdDE3NzQ2NTQxODAkajU5JGwwJGgw)
 <img width="903" height="572" alt="image" src="https://github.com/user-attachments/assets/8de60aa9-9519-433e-9b3f-3fc4a0761396" />
 In order to develop accurate control systems for the quadrotor platform, it is necessary to develop and analyze the equations of motion that define the quadrotor system. The quadrotor is defined by a set of non-linear equations which make accurate simulation as well as control difficult. Once all the components of the equations are developed, it is possible to simplify the equations of motion after making several assumptions about the method which the quadrotor will be operated. The goal is to make a model that is simple while still being as realistic as possible.
 Variable and Coordinate System Definition
+
+<img width="363" height="677" alt="image" src="https://github.com/user-attachments/assets/c9c54174-f1e6-4821-ba75-265e0c0088d7" />
+
+<img width="445" height="390" alt="image" src="https://github.com/user-attachments/assets/bd172e7e-5d3e-4248-b995-321683425b4c" />
+
+https://s3-us-west-2.amazonaws.com/selbystorage/wp-content/uploads/2015/05/15213658/transDynamicEqns.png
+<img width="414" height="557" alt="image" src="https://github.com/user-attachments/assets/8460773c-539a-4ec1-b024-46c80edfa966" />
+
+
+<img width="392" height="682" alt="image" src="https://github.com/user-attachments/assets/1ce817f8-0323-43f9-9c90-d6e72cc1885b" />
+
+<img width="740" height="539" alt="image" src="https://github.com/user-attachments/assets/ecd0d250-07b0-49be-95cb-3ddec474c7ab" />
 
 The quadrotor vehicle operates on the concept of variable torques and thrusts. Each rotor consists of a brushless DC motor and rotor with a fixed pitch. The motors are arranged in pairs along the horizontal and vertical axes with the forward pair rotating clockwise and the horizontal pair rotating counter-clockwise. This design results in the reaction torques from the pairs of motors being exactly opposed by each other if they are all spinning at the same speed. The elimination of the rotating moment allows the vehicle to maintain a constant heading while hovering. Yaw is controlled by varying the speeds of the pairs of motors to create a non-zero net counter torque. Altitude is controlled by varying the thrust from each motor by equal amounts to provide a net thrust vector and without a rotational moment. To move in the lateral directions, the relative speeds of each motor in the lateral pair are varied to create a desired lateral thrust offset. The simple design results in small platforms which are battery operated, able to perform a stable hover, and safe to use in indoor environments. The quadrotor is classified as an under-actuated system. While the quadrotor can move in 6 degrees of freedom (3 translational and 3 rotational), there are only 4 inputs that can be controlled (the speeds of the 4 motors). As will be shown below, the rotational and translational dynamics are coupled which presents an interesting control problem.
 
