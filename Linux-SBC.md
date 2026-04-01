@@ -1,0 +1,1 @@
+[Liontron boards](https://ib.bsb.br/rk3588-liontron-linux-system-usage-guide/)
